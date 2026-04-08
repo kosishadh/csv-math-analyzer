@@ -1,2 +1,20 @@
-# csv-math-analyzer
-This script analyzes airport flight data from CSV files. Users enter an airport code and year to calculate statistics like total flights, terminal usage, distance ranges, airline metrics, weather conditions, and destination frequency, then generates a histogram of departure times for a selected airline.
+#  CSV Math Analyzer
+
+A Python-based tool that analyzes numerical data from CSV files and performs mathematical computations such as summary statistics and data insights.
+
+##  Features
+- Load and process CSV files
+- Perform mathematical analysis on datasets
+- Calculate statistics (mean, sum, etc.)
+- Easy-to-use and lightweight
+
+##  Technologies Used
+- Python
+- Libraries: pandas / csv (update based on your code)
+- Git & GitHub
+
+##  Project Structure
+csv-math-analyzer/
+│── main.py
+│── sample_data.csv
+│── README.md
